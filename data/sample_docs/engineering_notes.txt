@@ -1,0 +1,12 @@
+
+Application: Payment Service
+
+Technology: Python and FastAPI
+
+Database: PostgreSQL
+
+Issue: Payment requests sometimes fail.
+
+Possible cause: Database connection timeout.
+
+Resolution: Increase the database connection timeout and check database availability.

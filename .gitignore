@@ -1,9 +1,9 @@
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
 
-# Python cache files
+# Python cache
 __pycache__/
 *.py[cod]
 
@@ -11,8 +11,22 @@ __pycache__/
 .env
 .env.*
 
+# ChromaDB database
+chroma_db/
+
+# Uploaded and personal documents
+data/uploads/
+data/reference_files/
+
+# Local sample and test documents
+data/sample_docs/
+
 # Testing cache
 .pytest_cache/
 
 # Editor settings
 .vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
